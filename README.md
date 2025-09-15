@@ -9,7 +9,7 @@
 ```bash
 https://github.com/shellproject318-wq/EKOX-bot.git
 ---
-
+```
 ```bash
 cd EKOX-bot
 ```
